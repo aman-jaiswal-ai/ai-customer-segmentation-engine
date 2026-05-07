@@ -1,34 +1,62 @@
-# AI Customer Segmentation Engine
+# 🛒 AI Customer Segmentation Engine
 
-## Overview
-This project uses Machine Learning clustering algorithms to segment e-commerce customers based on purchasing behaviour and engagement patterns.
+Machine Learning-based customer segmentation system that analyses e-commerce customer behaviour and groups customers into meaningful clusters using clustering algorithms.
 
-## Features
-- Customer segmentation using K-Means Clustering
+---
+
+# 🚀 Features
+
+- Customer segmentation using K-Means clustering
+- Customer behaviour and spending analysis
 - Data preprocessing and feature engineering
-- Behaviour analysis
-- Cluster visualisation
+- Exploratory data analysis and visualisation
+- Cluster identification for targeted marketing
 
-## Tech Stack
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+---
 
-## Workflow
+# 🧠 Problem Statement
+
+E-commerce platforms often struggle to understand customer purchasing behaviour and engagement patterns. This project uses Machine Learning clustering techniques to identify meaningful customer groups for personalised marketing and customer retention strategies.
+
+---
+
+# 🛠️ Tech Stack
+
+- **Python**
+- **Pandas**
+- **NumPy**
+- **Scikit-learn**
+- **Matplotlib**
+- **Seaborn**
+- **Jupyter Notebook**
+
+---
+
+# ⚙️ Workflow
+
 1. Data Cleaning
 2. Exploratory Data Analysis
-3. Feature Scaling
-4. K-Means Clustering
-5. Cluster Visualisation
+3. Feature Engineering
+4. Feature Scaling
+5. K-Means Clustering
+6. Cluster Visualisation
 
-## Dataset
-The dataset contains e-commerce customer behaviour and purchasing information.
+---
 
-## How to Run
+# 📊 Dataset Information
+
+The dataset contains e-commerce customer behaviour and purchasing information including:
+
+- Customer Income
+- Product Spending
+- Purchase Frequency
+- Website Activity
+- Customer Engagement
+- Recency Data
+
+---
+
+# ▶️ How to Run
 
 Install dependencies:
 
@@ -36,11 +64,29 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Run:
+Run the notebook:
 
 ```bash
 jupyter notebook
 ```
 
-## Author
+---
+
+# 📌 Future Improvements
+
+- Streamlit dashboard integration
+- Real-time customer analytics
+- Advanced clustering techniques
+- Interactive visualisation dashboard
+
+---
+
+# 👨‍💻 Author
+
 Aman Jaiswal
+
+- LinkedIn:  
+https://www.linkedin.com/in/amanjaiswal-aiml/
+
+- GitHub:  
+https://github.com/aman-jaiswal-ai
